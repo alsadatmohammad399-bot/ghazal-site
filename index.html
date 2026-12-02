@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>غزال | Ghazal — حلول رقمية لنشاطك التجاري</title>
+<meta name="description" content="غزال: منصة منيو إلكتروني وكاشير للمطاعم، منصة حجز للعيادات، تصميم لوجو وبوستات وفيديوهات إعلانية، وكتابة وترجمة ملفات. اطلب على واتساب 01015861991">
+<meta property="og:title" content="غزال | Ghazal — حلول رقمية لنشاطك التجاري">
+<meta property="og:description" content="منيو إلكتروني للمطاعم، حجز عيادات، تصميم، فيديوهات إعلانية. اطلب على واتساب 01015861991">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0c0c0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c0e; --card:#15151a; --card2:#1b1b22; --line:#2a2a33;
+    --gold:#e6c15c; --gold2:#f4d97e; --text:#f5f2ea; --muted:#b8b3a4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);line-height:1.8;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(12,12,14,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{font-weight:900;font-size:1.5rem;color:var(--gold);letter-spacing:.5px}
+  .brand small{color:var(--muted);font-weight:600;font-size:.75rem;display:block;line-height:1.2;margin-top:-4px}
+  .nav a.btn{background:var(--gold);color:#111;font-weight:800;padding:8px 18px;border-radius:999px;font-size:.9rem}
+
+  /* hero */
+  .hero{text-align:center;padding:80px 20px 60px;position:relative}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(230,193,92,.14),transparent 70%);pointer-events:none}
+  .badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 16px;font-size:.8rem;font-weight:700;margin-bottom:18px}
+  h1{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;line-height:1.4}
+  h1 span{color:var(--gold)}
+  .hero p{color:var(--muted);max-width:560px;margin:16px auto 30px;font-size:1.05rem}
+  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111;font-weight:800;padding:13px 30px;border-radius:999px;font-size:1rem;box-shadow:0 6px 24px rgba(230,193,92,.25)}
+  .btn-ghost{border:1px solid var(--line);padding:13px 30px;border-radius:999px;font-weight:700;color:var(--text)}
+
+  section{padding:56px 0}
+  .sec-title{text-align:center;margin-bottom:8px}
+  .sec-title h2{font-size:1.7rem;font-weight:900}
+  .sec-title h2 em{color:var(--gold);font-style:normal}
+  .sec-title p{color:var(--muted);font-size:.95rem;margin-bottom:34px}
+
+  /* services */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.2s}
+  .card:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .card .icon{font-size:1.7rem;margin-bottom:10px}
+  .card h3{font-size:1.1rem;font-weight:800;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+  .price{color:var(--gold);font-weight:800;font-size:1.05rem}
+  .price small{color:var(--muted);font-weight:600;font-size:.78rem}
+  .free{display:inline-block;background:rgba(230,193,92,.12);color:var(--gold);border-radius:8px;padding:2px 10px;font-size:.75rem;font-weight:700;margin-bottom:8px}
+
+  /* portfolio */
+  .work{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.2s}
+  .work:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .work .tag{font-size:.72rem;color:var(--gold);font-weight:700;border:1px solid var(--line);border-radius:999px;padding:2px 10px;display:inline-block;margin-bottom:10px}
+  .work h3{font-size:1.05rem;font-weight:800}
+  .work p{color:var(--muted);font-size:.85rem;margin-top:4px}
+  .work .go{color:var(--gold);font-size:.85rem;font-weight:700;margin-top:10px;display:inline-block}
+  .go-link{color:var(--gold);font-size:.88rem;font-weight:800;display:inline-block;margin-top:4px;border-bottom:1px dashed var(--gold)}
+
+  /* why */
+  .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;text-align:center}
+  .why div{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .why b{display:block;color:var(--gold);font-size:1.05rem;margin-bottom:4px}
+  .why span{color:var(--muted);font-size:.85rem}
+
+  /* contact */
+  .contact{background:linear-gradient(180deg,var(--card),var(--bg));border:1px solid var(--line);border-radius:24px;padding:44px 24px;text-align:center}
+  .contact h2{font-size:1.6rem;font-weight:900;margin-bottom:8px}
+  .contact p{color:var(--muted);margin-bottom:26px}
+  .chips{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:11px 22px;font-weight:700;font-size:.95rem;background:var(--card)}
+  .chip.wa{background:#0f2b1a;border-color:#1f7a4d;color:#7ce0a3}
+
+  footer{text-align:center;color:var(--muted);font-size:.8rem;padding:30px 20px 90px;border-top:1px solid var(--line);margin-top:40px}
+
+  /* floating whatsapp */
+  .wa-float{position:fixed;bottom:20px;left:20px;z-index:60;background:#25d366;color:#fff;font-weight:800;padding:13px 22px;border-radius:999px;box-shadow:0 8px 30px rgba(37,211,102,.35);font-size:.95rem}
+
+  @media (max-width:480px){
+    .hero{padding:60px 16px 44px}
+    section{padding:44px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">غزال<small>GHAZAL</small></div>
+    <a class="btn" href="https://wa.me/201015861991?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20%D8%BA%D8%B2%D8%A7%D9%84%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">اطلب الآن</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="badge">حلول رقمية للمطاعم والعيادات والمحلات</div>
+  <h1>نشاطك التجاري يستاهل حضور رقمي <span>يبيع عنك</span></h1>
+  <p>غزال بيبني لك منصتك وهويتك: منيو إلكتروني بكاشير للمطاعم، موقع حجز للعيادات، لوجوهات وتصميمات، وفيديوهات إعلانية — بأسعار واضحة وتسليم سريع.</p>
+  <div class="cta-row">
+    <a class="btn-gold" href="https://wa.me/201015861991?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20%D8%BA%D8%B2%D8%A7%D9%84%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+    <a class="btn-ghost" href="#work">شوف أعمالنا</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>خدماتنا <em>وأسعارنا</em></h2>
+      <p>أسعار واضحة من غير مفاجآت — والتجربة الأولى على حسابنا في منصة المنيو</p>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <div class="icon">🍽️</div>
+        <span class="free">٧ أيام تجربة مجانية</span>
+        <h3>منيو إلكتروني + كاشير للمطاعم</h3>
+        <p>منيو برابط وQR، الطلبات توصل للكاشير في ثواني وعلى واتساب المطعم، بدون أي عمولة على الطلبات. منصة غزالو — وفيها ١٢ استايل منيو تختار منهم (<a href="#styles" style="color:var(--gold);font-weight:700">شوف الاستايلات</a>).</p>
+        <div class="price">٦٠٠ ج/شهر <small>أو ٥٠٠٠ ج/سنة</small></div>
+      </div>
+
+      <div class="card">
+        <div class="icon">🩺</div>
+        <h3>منصة حجز للعيادات</h3>
+        <p>موقع حجز كامل باسم عيادتك: المريض يحجز أونلاين والحجز يوصلك أوتوماتيك، مع صفحة خدماتك وأسعارك.</p>
+        <div class="price">السعر عند التواصل</div>
+      </div>
+
+      <div class="card">
+        <div class="icon">✨</div>
+        <h3>تصميم لوجو</h3>
+        <p>لوجو يعبّر عن نشاطك ويصلح لكل الاستخدامات: صفحات، مطبوعات، واجهة محل.</p>
+        <div class="price">٣٠٠ ج</div>
+      </div>
+
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>تصميم بوستات</h3>
+        <p>بوستات سوشيال ميديا بشكل يشد العين ويليق ببراندك.</p>
+        <div class="price">١٠٠ ج <small>/ ٤ بوستات بـ ٣٠٠ ج</small></div>
+      </div>
+
+      <div class="card">
+        <div class="icon">📋</div>
+        <h3>تصميم منيو</h3>
+        <p>تصميم منيو مطعم أو كافيه جاهز للطباعة والنشر.</p>
+        <div class="price">٤٠٠ ج</div>
+      </div>
+
+      <div class="card">
+        <div class="icon">🎬</div>
+        <h3>فيديو إعلاني</h3>
+        <p>فيديو إعلان قصير لنشاطك جاهز للنشر على فيسبوك وتيك توك وانستجرام.</p>
+        <div class="price">٤٠٠ ج</div>
+      </div>
+
+      <div class="card">
+        <div class="icon">🎁</div>
+        <h3>باقة البداية</h3>
+        <p>باقة متكاملة للنشاط الجديد تغطيك من أول يوم.</p>
+        <div class="price">٦٠٠ ج</div>
+      </div>
+
+      <div class="card">
+        <div class="icon">📝</div>
+        <h3>كتابة وترجمة ملفات</h3>
+        <p>تفريغ وكتابة ملفات وترجمة عربي/إنجليزي بتنسيق احترافي وتسليم سريع.</p>
+        <div class="price">حسب حجم الشغل</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>من <em>شغلنا</em></h2>
+      <p>مواقع ومنصات شغالة دلوقتي — افتحها وجربها بنفسك</p>
+    </div>
+    <div class="grid">
+      <a class="work" href="https://ghazalo.vercel.app/" target="_blank" rel="noopener">
+        <span class="tag">منصة SaaS</span>
+        <h3>منصة غزالو</h3>
+        <p>منيو إلكتروني وكاشير وعروض للمطاعم — منصتنا الأساسية.</p>
+        <span class="go">افتح الموقع ←</span>
+      </a>
+      <a class="work" href="https://reyad-menu.vercel.app/" target="_blank" rel="noopener">
+        <span class="tag">موقع مطعم</span>
+        <h3>منيو مطعم الرياض</h3>
+        <p>موقع منيو كامل لمطعم، بطلبات واتساب.</p>
+        <span class="go">افتح الموقع ←</span>
+      </a>
+      <a class="work" href="https://sayed-elakeel-menu.vercel.app/" target="_blank" rel="noopener">
+        <span class="tag">موقع مطعم</span>
+        <h3>منيو سيد الأكيل</h3>
+        <p>منيو إلكتروني لمطعم بتصميم فاخر.</p>
+        <span class="go">افتح الموقع ←</span>
+      </a>
+      <a class="work" href="https://clinic-booking-ivory.vercel.app/" target="_blank" rel="noopener">
+        <span class="tag">منصة حجز</span>
+        <h3>منصة حجز العيادات</h3>
+        <p>حجز أونلاين للعيادات باسم كل دكتور.</p>
+        <span class="go">افتح الموقع ←</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="styles">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>استايلات <em>المنيو</em> في غزالو</h2>
+      <p>١٢ شكل جاهز للمنيو — المطعم بيختار اللي يليق بيه لما يسجل. جرب الديمو المباشر تحت كل استايل متاح</p>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <span class="free">الافتراضي</span>
+        <h3>كلاسيكي</h3>
+        <p>شبكة متوازنة ببطاقات نعناع ناعمة وصور واضحة تناسب معظم المطاعم والكافيهات.</p>
+        <a class="go-link" href="https://ghazalo.vercel.app/menu/demo-nakheel" target="_blank" rel="noopener">ديمو مباشر ←</a>
+      </div>
+
+      <div class="card">
+        <span class="free">الأكثر جذباً</span>
+        <h3>عصري</h3>
+        <p>تصميم بصري جريء ببطاقات عريضة وصور كبيرة تُبرز أطباقك وعروضك.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">أنيق وهادئ</span>
+        <h3>بسيط</h3>
+        <p>منيو هادئ ونظيف يركز على وضوح الاسم والوصف والسعر بأقل تشويش بصري.</p>
+        <a class="go-link" href="https://ghazalo.vercel.app/menu/whmy" target="_blank" rel="noopener">ديمو مباشر ←</a>
+      </div>
+
+      <div class="card">
+        <span class="free">للمنيو الكبير</span>
+        <h3>مكثف</h3>
+        <p>صفوف سريعة ومكثفة لعرض أكبر عدد من الأصناف في الشاشة والطلب بضغطة زر.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">شيف ذكي AI</span>
+        <h3>زين الشام (ملكي)</h3>
+        <p>تصميم ملكي فاخر بالذهبي والكحلي مع مساعد شيف ذكاء اصطناعي يرشح الوجبات للعميل.</p>
+        <a class="go-link" href="https://ghazalo.vercel.app/menu/dla-krshkr-m" target="_blank" rel="noopener">ديمو مباشر ←</a>
+      </div>
+
+      <div class="card">
+        <span class="free">فخم</span>
+        <h3>منتصف الليل</h3>
+        <p>خلفية سوداء فاخرة بلمسات ذهبية وصور كبيرة، مثالي للمطاعم الراقية والستيك هاوس.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">كافيه</span>
+        <h3>كافيه فريش</h3>
+        <p>ألوان دافئة وخفيفة بلمسة برتقالية، مناسب للكافيهات والحلويات والمشروبات.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">جريء</span>
+        <h3>ستريت فود</h3>
+        <p>ألوان حادة وخطوط عريضة للأكل السريع والبرجر والشاورما.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">بسيط</span>
+        <h3>ثلجي</h3>
+        <p>أبيض نظيف وخطوط رفيعة وتركيز كامل على الأسماء والأسعار، أنيق وسريع التحميل.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">بدون صور</span>
+        <h3>أنيق فاخر</h3>
+        <p>قالب راقٍ بالعاجي والذهبي بدون صور أطباق — مثالي للمطاعم اللي لسه معندهاش صور.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">جديد</span>
+        <h3>نار</h3>
+        <p>أسود دافئ وبرتقالي ناري، شريط عروض متحرك، تبويبات أقسام وصور كبيرة وشريط سفلي للسلة.</p>
+      </div>
+
+      <div class="card">
+        <span class="free">جديد</span>
+        <h3>فاخر فاتح</h3>
+        <p>كريمي وذهبي وأحمر غامق، زرار فاتح/داكن، كروت صور مزدوجة وشريط طلب ثابت وQR.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>ليه <em>غزال؟</em></h2>
+    </div>
+    <div class="why">
+      <div><b>أسعار واضحة</b><span>السعر معلن من الأول، من غير مفاوضات ولا مفاجآت</span></div>
+      <div><b>تسليم سريع</b><span>شغلك يخلص في أيام مش أسابيع</span></div>
+      <div><b>متابعة بعد التسليم</b><span>أي تعديل أو مشكلة، إحنا موجودين</span></div>
+      <div><b>شغل باسمك</b><span>المنصة والمنيو باسم نشاطك وبراندك، مش باسمنا</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>جاهز تبدأ؟</h2>
+      <p>ابعتلنا على واتساب وقولنا محتاج إيه، وهنرد عليك بكل التفاصيل. بنشتغل أونلاين مع كل البلاد.</p>
+      <div class="chips">
+        <a class="chip wa" href="https://wa.me/201015861991?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20%D8%BA%D8%B2%D8%A7%D9%84%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">واتساب: 01015861991</a>
+        <a class="chip" href="https://www.tiktok.com/@hasneen.r" target="_blank" rel="noopener">تيك توك: غزالو | منيو المطاعم</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  غزال © ٢٠٢٦ — كل الحقوق محفوظة
+</footer>
+
+<a class="wa-float" href="https://wa.me/201015861991?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20%D8%BA%D8%B2%D8%A7%D9%84%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">💬 اطلب على واتساب</a>
+
+</body>
+</html>
